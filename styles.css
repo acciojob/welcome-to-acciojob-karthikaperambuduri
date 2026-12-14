@@ -1,1 +1,76 @@
 /*  your css code here. If applicable */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: #244b8f;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #244b8f;
+    margin: 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #e5efff;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #244b8f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.about {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #244b8f;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
